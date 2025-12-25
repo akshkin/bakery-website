@@ -1,0 +1,96 @@
+{
+	"cupcakes": [
+		{
+			"name": "Vanilla Blueberry",
+			"price": 35,
+			"picture": "https://cdn.pixabay.com/photo/2019/05/07/15/43/cupcakes-4186218_1280.jpg"
+		},
+		{
+			"name": "Ferrero Rocher",
+			"price": 45,
+			"picture": "https://images.unsplash.com/photo-1603532648955-039310d9ed75?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Y3VwY2FrZXN8ZW58MHx8MHx8fDA%3D"
+		},
+		{
+			"name": "Red Velvet",
+			"price": 40,
+			"picture": "https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+		},
+		{
+			"name": "Chocolate Delight",
+			"price": 50,
+			"picture": "https://images.unsplash.com/photo-1640806354740-d47c98c190ea?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Y3VwY2FrZXN8ZW58MHx8MHx8fDA%3D"
+		},
+		{
+			"name": "Vanilla Dream",
+			"price": 35,
+			"picture": "https://images.unsplash.com/photo-1519869325930-281384150729?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Y3VwY2FrZXN8ZW58MHx8MHx8fDA%3D"
+		},
+		{
+			"name": "Oreo",
+			"price": 40,
+			"picture": "https://images.unsplash.com/photo-1612203985729-70726954388c?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+		},
+		{
+			"name": "Vanilla Strawberry",
+			"price": 35,
+			"picture": "https://cdn.pixabay.com/photo/2024/03/07/07/37/cupcakes-8617925_1280.jpg"
+		},
+		{
+			"name": "Lemon Delight",
+			"price": 35,
+			"picture": "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGN1cGNha2VzfGVufDB8fDB8fHww"
+		},
+		{
+			"name": "Mint Chocochip",
+			"price": 40,
+			"picture": "https://images.unsplash.com/photo-1587668178277-295251f900ce?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjN8fGN1cGNha2VzfGVufDB8fDB8fHww"
+		}
+	],
+	"weddingCakes": [
+		{
+			"name": "Lavender Whisper",
+			"price": 1500,
+			"picture": "https://images.unsplash.com/photo-1546379782-7b9235cf24ae?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHdlZGRpbmclMjBjYWtlc3xlbnwwfHwwfHx8MA%3D%3D"
+		},
+		{
+			"name": "Marble Elegance",
+			"price": 1000,
+			"picture": "https://images.unsplash.com/photo-1620525429871-81919b5bd668?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjJ8fHdlZGRpbmclMjBjYWtlc3xlbnwwfHwwfHx8MA%3D%3D"
+		},
+		{
+			"name": "The Modern Muse",
+			"price": 1200,
+			"picture": "https://images.unsplash.com/photo-1670529774874-601ce26eec53?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjh8fHdlZGRpbmclMjBjYWtlc3xlbnwwfHwwfHx8MA%3D%3D"
+		},
+		{
+			"name": "Gold promis cake",
+			"price": 2000,
+			"picture": "https://images.unsplash.com/photo-1630801059487-a75e2769819f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDl8fHdlZGRpbmclMjBjYWtlc3xlbnwwfHwwfHx8MA%3D%3D"
+		},
+		{
+			"name": "Vanilla Dream",
+			"price": 1800,
+			"picture": "https://images.unsplash.com/photo-1561702856-b4ec96854ed8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NzB8fHdlZGRpbmclMjBjYWtlc3xlbnwwfHwwfHx8MA%3D%3D"
+		},
+		{
+			"name": "The Nordic White",
+			"price": 1300,
+			"picture": "https://images.unsplash.com/photo-1659401083689-240a4f511a76?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTI2fHx3ZWRkaW5nJTIwY2FrZXN8ZW58MHx8MHx8fDA%3D"
+		},
+		{
+			"name": "The Velvet Cloud",
+			"price": 1000,
+			"picture": "https://images.unsplash.com/photo-1708601420992-311b013a01d5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTkwfHx3ZWRkaW5nJTIwY2FrZXN8ZW58MHx8MHx8fDA%3D"
+		},
+		{
+			"name": "Caramel Crown Cake",
+			"price": 1200,
+			"picture": "https://images.unsplash.com/photo-1721677337597-d54d69a8b7d6?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjQxfHx3ZWRkaW5nJTIwY2FrZXN8ZW58MHx8MHx8fDA%3D"
+		},
+		{
+			"name": "Rose Garden Dream",
+			"price": 1000,
+			"picture": "https://images.unsplash.com/photo-1574538860416-baadc5d4ec57?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8d2VkZGluZyUyMGNha2VzfGVufDB8fDB8fHww"
+		}
+	]
+}
